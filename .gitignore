@@ -1,0 +1,14 @@
+# Virtual env and Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# PySR / Julia outputs
+outputs/
+
+# IDE and OS
+.idea/
+.DS_Store
+*.swp
